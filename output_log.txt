@@ -1,0 +1,9 @@
+Question: What are the production 'Do's' for RAG?
+Answer: I don't know.
+
+Question: What is the difference between standard retrieval and the ColPali approach?
+Answer: The standard retrieval approach typically involves using Optical Character Recognition (OCR) to extract text from documents, such as PDFs, and then storing that information for retrieval. In contrast, the ColPali approach utilizes a vision language model (PaliGemma-3B) that processes images by splitting them into patches and embedding those patches into the model. This method allows for late interaction matching using ColBERT, which has shown to yield better results—approximately 15% improvement—over standard retrieval systems that rely on OCR. The ColPali approach focuses on image representation and retrieval without the need for text extraction, which may lead to more effective information retrieval from visual data.
+
+Question: Why is hybrid search better than vector-only search?
+Answer: Hybrid search is better than vector-only search because it combines the strengths of both vector-based and BM25 (a traditional information retrieval model) approaches. Vector-only search may miss exact matches and acronyms, while BM25 lacks semantic understanding. By using hybrid search, you can achieve better retrieval quality, as evidenced by studies showing a significant reduction in retrieval failures when hybrid search is employed alongside reranking techniques. This combination allows for more accurate and relevant search results, especially in complex queries that span multiple sources.
+
